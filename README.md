@@ -1,9 +1,7 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" alt="Cassette tape reading Shanthi Sree Lekkala, Software Engineer, Backend, Data, AI, in a seasonal desk scene" width="100%">
-</picture>
+<img src="assets/hero-light.svg#gh-light-mode-only" alt="Cassette tape reading Shanthi Sree Lekkala, Software Engineer, Backend, Data, AI, in a seasonal desk scene" width="100%">
+<img src="assets/hero-dark.svg#gh-dark-mode-only" alt="Cassette tape reading Shanthi Sree Lekkala, Software Engineer, Backend, Data, AI, in a seasonal night scene" width="100%">
 
 **Software Engineer · Backend, Data & AI**
 MS Computer Science, Purdue · Pennsylvania, USA · [LinkedIn](https://www.linkedin.com/in/shanthi-sree)
@@ -133,10 +131,8 @@ I'm a software engineer who likes turning messy problems into dependable systems
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,fastapi,cs,dotnet,java,ts,js,react,spring,django,cpp,postgres,mysql,mongodb,redis,azure,aws,gcp,docker,githubactions,git,linux&theme=dark&perline=11">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,cs,dotnet,java,ts,js,react,spring,django,cpp,postgres,mysql,mongodb,redis,azure,aws,gcp,docker,githubactions,git,linux&theme=light&perline=11" alt="Python, FastAPI, C#, .NET, Java, TypeScript, JavaScript, React, Spring, Django, C++, PostgreSQL, MySQL, MongoDB, Redis, Azure, AWS, GCP, Docker, GitHub Actions, Git, Linux">
-</picture>
+<img src="https://skillicons.dev/icons?i=py,fastapi,cs,dotnet,java,ts,js,react,spring,django,cpp,postgres,mysql,mongodb,redis,azure,aws,gcp,docker,githubactions,git,linux&theme=light&perline=11#gh-light-mode-only" alt="Python, FastAPI, C#, .NET, Java, TypeScript, JavaScript, React, Spring, Django, C++, PostgreSQL, MySQL, MongoDB, Redis, Azure, AWS, GCP, Docker, GitHub Actions, Git, Linux">
+<img src="https://skillicons.dev/icons?i=py,fastapi,cs,dotnet,java,ts,js,react,spring,django,cpp,postgres,mysql,mongodb,redis,azure,aws,gcp,docker,githubactions,git,linux&theme=dark&perline=11#gh-dark-mode-only" alt="Python, FastAPI, C#, .NET, Java, TypeScript, JavaScript, React, Spring, Django, C++, PostgreSQL, MySQL, MongoDB, Redis, Azure, AWS, GCP, Docker, GitHub Actions, Git, Linux">
 
 **Healthcare interoperability**
 
