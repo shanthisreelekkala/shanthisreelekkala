@@ -28,18 +28,6 @@ I'm a software engineer who writes Python, C#, Java and TypeScript, mostly on th
 
 ---
 
-## 🧭 Path so far
-
-| When | What | Highlights |
-|---|---|---|
-| 2026 → now | **Associate Engineer**, healthcare patient-engagement platform | Reporting automation, Azure monitoring and analytics, an interoperability API, AI tooling |
-| 2025 → 2026 | **Software Engineer Trainee** | Agile dev team, dashboards and reports, datasets for AI model training and inference |
-| 2023 → 2025 | **MS Computer Science**, Purdue | ML, data mining, cloud computing, databases, AI-assisted software engineering |
-| 2021 → 2022 | **Software Engineer**, logistics platform | FastAPI + PostgreSQL APIs for 2,000+ users, React dashboards over 15+ endpoints, JWT auth, CI/CD that cut deployment failures from ~30% to ~15% |
-| 2017 → 2020 | **B.Sc.** Maths, Computer Science, Statistics | Osmania University, Hyderabad |
-
----
-
 ## 💼 Healthcare & Software Engineering
 
 <details>
