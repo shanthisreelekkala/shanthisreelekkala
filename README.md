@@ -14,14 +14,14 @@ MS Computer Science, Purdue · Pennsylvania, USA · [LinkedIn](https://www.linke
 
 ## 👋 About
 
-I'm a software engineer who writes Python, C#, Java and TypeScript, mostly on the backend and increasingly on data and AI tooling. Healthcare is where I've done most of my professional work, so I know FHIR, EHR integrations and PHI-safe engineering well, but the skills carry anywhere. I like code that is tested, observable and documented well enough for someone else to run.
+I'm a software engineer who likes turning messy problems into dependable systems. I write Python, C#, Java and TypeScript, mostly on the backend, and I'm increasingly drawn to data and AI tooling. Right now I'm working in healthcare, on FHIR and EHR integrations, but that's where I'm working, not all I am. What I bring travels anywhere: code that is tested, observable and documented well enough for someone else to run.
 
 | | |
 |---|---|
 | **Focus** | Backend services · data pipelines · AI-powered tooling |
 | **Languages** | Python · C# · Java · TypeScript · SQL · KQL |
 | **Cloud** | Azure (primary) · AWS · GCP |
-| **Domain** | Healthcare interoperability (FHIR R4, EHR integrations) |
+| **Currently in** | Healthcare interoperability (FHIR R4, EHR integrations) |
 | **Education** | MS Computer Science, Purdue University |
 
 *Most of my professional work is on private systems, so the details below are kept general. Click a track to expand it.*
