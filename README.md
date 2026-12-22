@@ -125,6 +125,7 @@ I'm a software engineer who writes Python, C#, Java and TypeScript, mostly on th
 - **Claude Certified Developer: Foundations** · Anthropic
 - **Claude Certified Associate: Foundations** · Anthropic
 - **Claude Certified Architect: Foundations** · Anthropic
+- **Microsoft Certified: Azure Fundamentals** (AZ-900) · Microsoft
 
 ---
 
