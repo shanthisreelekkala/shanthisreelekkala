@@ -120,6 +120,14 @@ I'm a software engineer who writes Python, C#, Java and TypeScript, mostly on th
 
 ---
 
+## 🎓 Certifications
+
+- **Claude Certified Developer: Foundations** · Anthropic
+- **Claude Certified Associate: Foundations** · Anthropic
+- **Claude Certified Architect: Foundations** · Anthropic
+
+---
+
 ## ⚡ Tech stack
 
 <div align="center">
