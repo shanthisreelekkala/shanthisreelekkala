@@ -110,11 +110,13 @@ I'm a software engineer who writes Python, C#, Java and TypeScript, mostly on th
 
 ## 🧠 How I work
 
-- **Verify, don't assume.** A script that runs without errors isn't proof it works. I reproduce last month's numbers with new code before trusting it.
-- **Trace every number.** One defensible figure per metric, reconciled across independent sources.
-- **Fix the source of truth.** Stale docs, templates and READMEs get corrected so later runs inherit the fix.
-- **Write the runbook.** If only I can operate it, it isn't done.
-- **Least privilege.** Separate credentials, scoped access, secrets kept out of docs and logs.
+- **Trust, then verify.** "No errors" isn't the same as "correct". I check new code against results I already know are right before I rely on it.
+- **Every number has a paper trail.** If a figure can't be traced to its source and confirmed by a second, independent one, it doesn't ship.
+- **Silent failures are the dangerous ones.** I hunt for what's quietly missing, dropped or double-counted, not only what's loudly broken.
+- **Fix the cause, then the docs.** Root cause first, then leave the guide, template or config better so the next person doesn't hit the same wall.
+- **Build it so someone else can run it.** Runbooks, checklists and a rollback plan are part of the deliverable.
+- **Least privilege by default.** Scoped access, separated credentials, and nothing sensitive in logs or docs.
+- **Constraints are a design input.** When the usual tool isn't allowed, I find a safe way around it, not a shortcut.
 
 ---
 
