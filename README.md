@@ -120,11 +120,6 @@ I'm a software engineer who writes Python, C#, Java and TypeScript, mostly on th
 
 ---
 
-## 🌱 Personal projects
-
-- **CodePulse:** developer analytics platform (React, FastAPI, Celery, Redis, Docker, GitHub OAuth)
-- **Multi-Agent Pac-Man:** decentralized Q-learning agents in Python
-
 ## ⚡ Tech stack
 
 <div align="center">
